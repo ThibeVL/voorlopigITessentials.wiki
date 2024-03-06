@@ -45,6 +45,9 @@ Hopelijk helpt dit je om te beginnen met Docker. Vergeet niet om het zelf te pro
     `environment:`
       `POSTGRES_PASSWORD: mijnwachtwoord`
 
+
+**Andere voorbeeld commando's**
+
 docker run mijnwebapp: Start een container van de mijnwebapp image.
 docker build -t mijnwebapp .: Maakt een Docker image genaamd mijnwebapp van de Dockerfile in de huidige directory.
 docker ps: Laat alle draaiende containers zien. Gebruik docker ps -a om alle containers te zien, ook de gestopte.
