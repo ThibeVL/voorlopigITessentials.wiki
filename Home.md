@@ -12,6 +12,8 @@ Installatie
 
 Om Docker te installeren, volg je gewoon de stappen op de officiële Docker website voor jouw besturingssysteem (Windows, macOS, Linux). Als je vastloopt, zijn er veel tutorials en forums online waar je hulp kunt krijgen.
 
+Zie link [Docker install](https://docs.docker.com/engine/install/)
+
 **Basiscommando's**
 
 docker run: Start een container.
@@ -26,8 +28,6 @@ Een Dockerfile vertelt Docker hoe je app moet worden gebouwd. Een simpel voorbee
 **Docker Compose**
 
 Docker Compose helpt je om met één commando meerdere containers te starten en te beheren. Je beschrijft in een docker-compose.yml bestand hoe je omgeving eruitziet, bijvoorbeeld een webserver samen met een database.
-
-Hopelijk helpt dit je om te beginnen met Docker. Vergeet niet om het zelf te proberen en online hulp te zoeken als je ergens niet uitkomt!
 
 
 **VOORBEELD COMPOSER:**
