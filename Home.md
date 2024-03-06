@@ -1,0 +1,52 @@
+**Inleiding tot Docker**
+
+Docker is een tool die het makkelijker maakt om apps te maken, te draaien en te delen door ze in containers te verpakken. Denk aan containers als super flexibele, lichtgewicht doosjes voor je software. Docker wordt gebruikt omdat het je helpt om je app overal te laten werken, net zo makkelijk op je laptop als op een grote server, zonder dat je problemen krijgt omdat de omgeving anders is.
+
+**Belangrijkste Concepten**
+
+Containers: Dit zijn geïsoleerde plekjes waar je app kan draaien met alles wat het nodig heeft. Het is net als een mini-computer binnen je computer.
+Images: De blauwdrukken voor containers. Ze zeggen hoe een container eruit moet zien en welke software erop moet.
+Dockerfile: Een receptenboekje voor Docker om te vertellen hoe je image gebouwd moet worden. Je schrijft hierin stap voor stap wat er moet gebeuren.
+Docker Hub: Een soort app-winkel voor Docker images. Je kunt hier images vinden die anderen hebben gemaakt of je eigen images delen.
+Installatie
+
+Om Docker te installeren, volg je gewoon de stappen op de officiële Docker website voor jouw besturingssysteem (Windows, macOS, Linux). Als je vastloopt, zijn er veel tutorials en forums online waar je hulp kunt krijgen.
+
+**Basiscommando's**
+
+docker run: Start een container.
+docker build: Maakt een image aan van je Dockerfile.
+docker ps: Laat zien welke containers op dit moment draaien.
+docker images: Laat zien welke images je hebt.
+
+**Dockerfile**
+
+Een Dockerfile vertelt Docker hoe je app moet worden gebouwd. Een simpel voorbeeld is een webserver starten. Hierin staat bijvoorbeeld welke basisimage je wilt gebruiken en welke commando's er moeten worden uitgevoerd.
+
+**Docker Compose**
+
+Docker Compose helpt je om met één commando meerdere containers te starten en te beheren. Je beschrijft in een docker-compose.yml bestand hoe je omgeving eruitziet, bijvoorbeeld een webserver samen met een database.
+
+Hopelijk helpt dit je om te beginnen met Docker. Vergeet niet om het zelf te proberen en online hulp te zoeken als je ergens niet uitkomt!
+
+
+**VOORBEELD COMPOSER:**
+
+`version: '3'`
+`services:`
+  `web:`
+    `image: mijnwebapp:latest`
+    `ports:`
+      `- "5000:5000"`
+    `depends_on:`
+      `- db`
+  `db:`
+    `image: postgres:latest`
+    `environment:`
+      `POSTGRES_PASSWORD: mijnwachtwoord`
+
+docker run mijnwebapp: Start een container van de mijnwebapp image.
+docker build -t mijnwebapp .: Maakt een Docker image genaamd mijnwebapp van de Dockerfile in de huidige directory.
+docker ps: Laat alle draaiende containers zien. Gebruik docker ps -a om alle containers te zien, ook de gestopte.
+docker images: Laat alle Docker images zien die op je machine staan.
+
