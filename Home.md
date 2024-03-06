@@ -12,6 +12,10 @@ Installatie
 
 Om Docker te installeren, volg je gewoon de stappen op de officiële Docker website voor jouw besturingssysteem (Windows, macOS, Linux). Als je vastloopt, zijn er veel tutorials en forums online waar je hulp kunt krijgen.
 
+1. Bezoek de docker website
+2. Kies jouw juiste besturingssyteem 
+3. Begin met het volgen van de stappen
+
 Zie link [Docker install](https://docs.docker.com/engine/install/)
 
 **Basiscommando's**
