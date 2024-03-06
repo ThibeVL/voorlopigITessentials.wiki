@@ -52,8 +52,15 @@ Docker Compose helpt je om met één commando meerdere containers te starten en 
 
 **Andere voorbeeld commando's**
 
-`docker run mijnwebapp`: Start een container van de mijnwebapp image.
-`docker build -t mijnwebapp .`: Maakt een Docker image genaamd mijnwebapp van de Dockerfile in de huidige directory.
-`docker ps`: Laat alle draaiende containers zien. Gebruik docker ps -a om alle containers te zien, ook de gestopte.
-`docker images`: Laat alle Docker images zien die op je machine staan.
+Start een container van de mijnwebapp image:
+`docker run mijnwebapp`
+
+Maakt een Docker image genaamd mijnwebapp van de Dockerfile in de huidige directory:
+`docker build -t mijnwebapp .`
+
+Laat alle draaiende containers zien. Gebruik docker ps -a om alle containers te zien, ook de gestopte:
+`docker ps`
+
+Laat alle Docker images zien die op je machine staan.
+`docker images`
 
