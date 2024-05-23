@@ -67,6 +67,9 @@ Laat alle Docker images zien die op je machine staan.
 `docker images`
 
 
+
+
+
 **DE INSTALLATIE OP DE DRIE SOFTWARE SYSTEMEN**
 
 **Installatie op Windows**
