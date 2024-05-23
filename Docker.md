@@ -10,6 +10,8 @@ Dockerfile: Een receptenboekje voor Docker om te vertellen hoe je image gebouwd 
 Docker Hub: Een soort app-winkel voor Docker images. Je kunt hier images vinden die anderen hebben gemaakt of je eigen images delen.
 Installatie
 
+**BASIS INSTALLATIE, beneden op pagina de volledige uitleg!**
+
 Om Docker te installeren, volg je gewoon de stappen op de officiële Docker website voor jouw besturingssysteem (Windows, macOS, Linux). Als je vastloopt, zijn er veel tutorials en forums online waar je hulp kunt krijgen.
 
 1. Bezoek de docker website
