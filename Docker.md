@@ -64,3 +64,49 @@ Laat alle draaiende containers zien. Gebruik docker ps -a om alle containers te 
 Laat alle Docker images zien die op je machine staan.
 `docker images`
 
+
+**DE INSTALLATIE OP DE DRIE SOFTWARES**
+
+**Installatie op Windows**
+Bezoek de Docker Website:
+Ga naar de [Docker install](https://docs.docker.com/engine/install/) pagina.
+
+Download Docker Desktop:
+Klik op de knop om Docker Desktop voor Windows te downloaden.
+
+Installeer Docker Desktop:
+
+Dubbelklik op het gedownloade bestand om het installatieproces te starten.
+Volg de installatie-instructies. Tijdens de installatie kan je gevraagd worden om WSL 2 (Windows Subsystem for Linux) te installeren als het nog niet is geïnstalleerd. Dit is vereist voor Docker Desktop.
+Start Docker Desktop:
+Na de installatie, start Docker Desktop en wacht tot het Docker symbool in je systeemvak aangeeft dat Docker draait.
+
+**Installatie op macOS**
+Bezoek de Docker Website:
+Ga naar de [Docker install](https://docs.docker.com/engine/install/) pagina.
+
+Download Docker Desktop:
+Klik op de knop om Docker Desktop voor macOS te downloaden.
+
+Installeer Docker Desktop:
+
+Open het gedownloade .dmg bestand.
+Sleep het Docker icoon naar de Applications map.
+Start Docker Desktop:
+Ga naar je Applications map en start Docker. Wacht tot het Docker symbool in je menubalk aangeeft dat Docker draait.
+
+
+
+**Installatie Linux**
+
+Dit is wat complexer, dit is afhankelijk de linux distributie
+
+Dit is voornamelijk met commando's
+
+En belangrijk hiervoor zijn de packages:
+
+* sudo apt-get install
+* ca-certificates
+* curl
+* gnupg
+* lsb-release
