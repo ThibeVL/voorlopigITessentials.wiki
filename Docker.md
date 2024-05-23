@@ -37,21 +37,21 @@ Docker Compose helpt je om met één commando meerdere containers te starten en 
 
 
 **VOORBEELD COMPOSER:**
+```yaml
+ version: '3'
+ `services:`
+   `web:`
+     `image: mijnwebapp:latest`
+     `ports:`
+       `- "5000:5000"`
+     `depends_on:`
+       `- db`
+   `db:`
+     `image: postgres:latest`
+     `environment:`
+       `POSTGRES_PASSWORD: mijnwachtwoord`
 
-> `version: '3'`
-> `services:`
->   `web:`
->     `image: mijnwebapp:latest`
->     `ports:`
->       `- "5000:5000"`
->     `depends_on:`
->       `- db`
->   `db:`
->     `image: postgres:latest`
->     `environment:`
->       `POSTGRES_PASSWORD: mijnwachtwoord`
-
-***
+```
 
 
 **Andere voorbeeld commando's**
