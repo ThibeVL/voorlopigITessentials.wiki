@@ -7,7 +7,7 @@ Drupal is een krachtig en flexibel Content Management Systeem (CMS) dat wordt ge
 
 Ik heb gekozen voor Drupal omdat ik er al eerder mee heb gewerkt in een vorig semester voor content management systemen. Deze eerdere ervaring heeft me een goed inzicht gegeven in hoe krachtig en veelzijdig Drupal is. Bovendien biedt het de mogelijkheid om zowel eenvoudige als zeer complexe websites te maken, wat het een interessante keuze maakt om verder te verkennen en mee te werken.
 
-Belangrijkste concepten van Drupal:
+# Belangrijkste concepten van Drupal:
 
 ## Modulariteit:
 
