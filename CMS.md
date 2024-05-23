@@ -41,3 +41,7 @@ Drupal is voornamelijk geschreven in PHP. Voor de front-end gebruikt het HTML, C
 * The Economist: Een internationale nieuwssite.
 * NASA: De Amerikaanse ruimtevaartorganisatie gebruikt Drupal voor een aantal van haar websites.
 * Tesla: De officiële website van Tesla Motors is gebouwd op Drupal.
+
+
+# De opstart van het drupal project
+
