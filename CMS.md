@@ -15,18 +15,19 @@ Drupal is gebouwd op een modulair systeem. Dit betekent dat de kern van Drupal r
 Content Types en Fields:
 
 In Drupal kun je verschillende soorten inhoud (content types) definiëren, zoals artikelen, pagina's, blogs, etc. Elk content type kan verschillende velden (fields) hebben, zoals tekstvelden, afbeeldingsvelden, en datumvelden.
- Taxonomie:
+## Taxonomie:
 
-* Drupal biedt een krachtig systeem voor het organiseren en categoriseren van inhoud via taxonomieën. Dit kan helpen bij het creëren van gestructureerde en georganiseerde inhoud.
-Views:
+Drupal biedt een krachtig systeem voor het organiseren en categoriseren van inhoud via taxonomieën. Dit kan helpen bij het creëren van gestructureerde en georganiseerde inhoud.
+## Views:
 
-* Views is een module in Drupal waarmee je complexe queries kunt maken en de resultaten kunt weergeven in verschillende formaten, zoals lijsten, tabellen of grafieken. Dit maakt het mogelijk om op maat gemaakte inhoudslijsten te creëren zonder te hoeven programmeren.
- Themes:
+Views is een module in Drupal waarmee je complexe queries kunt maken en de resultaten kunt weergeven in verschillende formaten, zoals lijsten, tabellen of grafieken. Dit maakt het mogelijk om op maat gemaakte inhoudslijsten te creëren zonder te hoeven programmeren.
+## Themes:
 
-* Drupal maakt gebruik van theming om de look en feel van een website aan te passen. Je kunt bestaande thema's gebruiken of je eigen thema's ontwikkelen om de site aan te passen aan je specifieke wensen.
-* Roles and Permissions:
+Drupal maakt gebruik van theming om de look en feel van een website aan te passen. Je kunt bestaande thema's gebruiken of je eigen thema's ontwikkelen om de site aan te passen aan je specifieke wensen.
 
-* Beheer van gebruikersrollen en permissies is zeer gedetailleerd in Drupal. Je kunt precies definiëren wat elke gebruiker of gebruikersrol wel of niet mag doen op de site.
+## Roles and Permissions:
+
+Beheer van gebruikersrollen en permissies is zeer gedetailleerd in Drupal. Je kunt precies definiëren wat elke gebruiker of gebruikersrol wel of niet mag doen op de site.
 
 ## Multilingual:
 
