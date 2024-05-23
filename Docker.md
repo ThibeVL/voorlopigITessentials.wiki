@@ -51,6 +51,8 @@ Docker Compose helpt je om met één commando meerdere containers te starten en 
 >     `environment:`
 >       `POSTGRES_PASSWORD: mijnwachtwoord`
 
+***
+
 
 **Andere voorbeeld commando's**
 
