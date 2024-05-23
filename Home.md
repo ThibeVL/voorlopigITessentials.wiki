@@ -1,1 +1,1 @@
-Welcome to the voorlopigITessentials wiki!
+Dit is de algemene home pagina van mijn opdrachten IT Landscape
