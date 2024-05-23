@@ -20,10 +20,10 @@ Zie link [Docker install](https://docs.docker.com/engine/install/)
 
 **Basiscommando's**
 
-docker run: Start een container.
-docker build: Maakt een image aan van je Dockerfile.
-docker ps: Laat zien welke containers op dit moment draaien.
-docker images: Laat zien welke images je hebt.
+* `docker run`: Start een container.
+* `docker build`: Maakt een image aan van je Dockerfile.
+* `docker ps:` Laat zien welke containers op dit moment draaien.
+* `docker images`: Laat zien welke images je hebt.
 
 **Dockerfile**
 
