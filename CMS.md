@@ -45,34 +45,64 @@ Drupal is voornamelijk geschreven in PHP. Voor de front-end gebruikt het HTML, C
 
 # De opstart van het drupal project
 ### Setup
+Download docker via de officiele website. [Link](https://hub.docker.com/_/drupal/) die hierbij kan helpen.
+
 Eerst en vooral maak je een nieuwe folder aan, hierin steek je een file genaamd docker-compose.yml
 In deze file steek je: 
 
 ```yml
-version: '3'
+# Drupal with PostgreSQL
+#
+# Access via "http://localhost:8080"
+#   (or "http://$(docker-machine ip):8080" if using docker-machine)
+#
+# During initial Drupal setup,
+# Database type: PostgreSQL
+# Database name: postgres
+# Database username: postgres
+# Database password: example
+# ADVANCED OPTIONS; Database host: postgres
+
+version: "3.1"
 
 services:
   drupal:
-    image: drupal
+    image: drupal:10-apache
     ports:
       - 8080:80
     volumes:
-      - ./drupal:/var/www/html
-    environment:
-      - MYSQL_HOST=database
-      - MYSQL_DATABASE=drupal
-      - MYSQL_USER=drupal
-      - MYSQL_PASSWORD=drupal
+      - /var/www/html/modules
+      - /var/www/html/profiles
+      - /var/www/html/themes
+      # this takes advantage of the feature in Docker that a new anonymous
+      # volume (which is what we're creating here) will be initialized with the
+      # existing content of the image at the same location
+      - /var/www/html/sites
+    restart: always
 
-  database:
-    image: mysql:5.7
+  postgres:
+    image: postgres:16
     environment:
-      - MYSQL_DATABASE=drupal
-      - MYSQL_USER=drupal
-      - MYSQL_PASSWORD=drupal
-      - MYSQL_ROOT_PASSWORD=root
+      POSTGRES_PASSWORD: example
+    restart: always
+
 ```
 
 Vervolgens doe je in het zelfde bestand docker-compose up -d
+
+Dan moet je browsen naar de localhost:8080, je kan zelf aangeven in welke host je dit wilt in de docker-compose.
+Dan krijg je een setup pagina waar je alles goed moet invullen, voor de databank is het die data in de commentaar in de docker-compose.yml
+
+
+Nu kan je aan de slag als je dit ziet:
+![image](https://github.com/ThibeVL/voorlopigITessentials/assets/114235459/9450a905-5f44-4a86-8aff-ded28de3d696)
+
+Bij inhoud kan je een pagina toevoegen, als je kiest voor eenvoudige pagina, en daar je cv uploaden. Bijvoorbeeld:
+
+![image](https://github.com/ThibeVL/voorlopigITessentials/assets/114235459/3b9a2c8f-e086-448d-845f-757330e6cb5e)
+
+![image](https://github.com/ThibeVL/voorlopigITessentials/assets/114235459/d7741374-791f-4b46-b280-b4affb12d23d)
+
+Er zijn natuurlijk veel meer mogelijkheden en je kan bijvoorbeeld de cv laten redirecten via de navigatiebar of een custom path aanmaken voor je CV.
 
 
