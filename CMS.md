@@ -44,4 +44,35 @@ Drupal is voornamelijk geschreven in PHP. Voor de front-end gebruikt het HTML, C
 
 
 # De opstart van het drupal project
+### Setup
+Eerst en vooral maak je een nieuwe folder aan, hierin steek je een file genaamd docker-compose.yml
+In deze file steek je: 
+
+```yml
+version: '3'
+
+services:
+  drupal:
+    image: drupal
+    ports:
+      - 8080:80
+    volumes:
+      - ./drupal:/var/www/html
+    environment:
+      - MYSQL_HOST=database
+      - MYSQL_DATABASE=drupal
+      - MYSQL_USER=drupal
+      - MYSQL_PASSWORD=drupal
+
+  database:
+    image: mysql:5.7
+    environment:
+      - MYSQL_DATABASE=drupal
+      - MYSQL_USER=drupal
+      - MYSQL_PASSWORD=drupal
+      - MYSQL_ROOT_PASSWORD=root
+```
+
+Vervolgens doe je in het zelfde bestand docker-compose up -d
+
 
