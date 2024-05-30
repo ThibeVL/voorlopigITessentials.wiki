@@ -21,10 +21,10 @@ Navigeer naar de file:
 
 
 Je zou de volgende volgorde moeten zien:
-âââ getting-started-app/
-â âââ package.json
-â âââ README.md
-â âââ spec/
-â âââ src/
-â âââ yarn.lock
+ getting-started-app/
+ package.json
+ README.md
+ spec/
+ src/
+ yarn.lock
 
