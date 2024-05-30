@@ -22,18 +22,18 @@ Navigeer naar de file:
 
 
 Je zou de volgende volgorde moeten zien:
- ```getting-started-app/
- package.json
- README.md
- spec/
- src/
- yarn.lock```
+>  getting-started-app/
+>  package.json
+>  README.md
+>  spec/
+>  src/
+>  yarn.lock
 
 ## Aanmaken en opzetten van het project
 
 Voer in jouw git bash het volgende uit:
 ![image](https://github.com/ThibeVL/voorlopigITessentials/assets/114235459/c1ae4ffd-d570-43c5-a42b-6b6fffcb5b35)
-```sh touch dockerfile``` : Dit maakt een nieuw bestand aan in het project. In je huidige locatie.
+`sh touch dockerfile `: Dit maakt een nieuw bestand aan in het project. In je huidige locatie.
 
 In jouw Visual Studio Code of andere teksteditor, kan je nu naar deze file gaan en het volgende erin steken:
 ```FROM node:18-alpine
@@ -45,14 +45,13 @@ EXPOSE 3000
 ```
 
 In je git bash menu ga je weer een commando moeten uitvoeren, namelijk: 
-```sh
-docker build -t getting-started ```
+`docker build -t getting-started `
 
 dit vertelt Docker om een nieuwe image te bouwen met de tag getting-started vanuit de huidige directory (.).
 
 Voer dan een nieuw commando uit, in de git bash namelijk:
-```sh
-docker run -dp 127.0.0.1:3000:3000 getting-started```
+
+`docker run -dp 127.0.0.1:3000:3000 getting-started`
 
 dit start de container in gedetacheerde modus (-d), met poort 3000 van de container gebonden aan poort 3000 op je lokale machine (-p 127.0.0.1:3000:3000), en gebruikt de getting-started image.
 
