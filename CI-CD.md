@@ -18,8 +18,7 @@ git clone https://github.com/docker/getting-started-app.git
 ```
 
 Navigeer naar de file:
-```sh
-cd getting-started-app```
+```sh cd getting-started-app```
 
 
 Je zou de volgende volgorde moeten zien:
