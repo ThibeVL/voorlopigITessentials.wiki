@@ -21,7 +21,7 @@ In het kort, MongoDB is een moderne en flexibele manier om veel verschillende so
 # Opstart van MongoDB
 
 Je hebt al in de voorgaande tutorial gezien hoe je een docker project opstart, om MingoDB te gebruiken heb je docker nodig.
-Dus ga start dit al op.
+Dus start dit al op (De desktop versie).
 
 # Vervolgens:
 
