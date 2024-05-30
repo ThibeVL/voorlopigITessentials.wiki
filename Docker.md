@@ -1,8 +1,8 @@
-**Inleiding tot Docker**
+# **Inleiding tot Docker**
 
 Docker is een tool die het makkelijker maakt om apps te maken, te draaien en te delen door ze in containers te verpakken. Denk aan containers als super flexibele, lichtgewicht doosjes voor je software. Docker wordt gebruikt omdat het je helpt om je app overal te laten werken, net zo makkelijk op je laptop als op een grote server, zonder dat je problemen krijgt omdat de omgeving anders is.
 
-**Belangrijkste Concepten**
+## **Belangrijkste Concepten**
 
 Containers: Dit zijn geïsoleerde plekjes waar je app kan draaien met alles wat het nodig heeft. Het is net als een mini-computer binnen je computer.
 Images: De blauwdrukken voor containers. Ze zeggen hoe een container eruit moet zien en welke software erop moet.
@@ -10,7 +10,7 @@ Dockerfile: Een receptenboekje voor Docker om te vertellen hoe je image gebouwd 
 Docker Hub: Een soort app-winkel voor Docker images. Je kunt hier images vinden die anderen hebben gemaakt of je eigen images delen.
 Installatie
 
-**BASIS INSTALLATIE, beneden op pagina de volledige uitleg!**
+## **BASIS INSTALLATIE, beneden op pagina de volledige uitleg!**
 
 Om Docker te installeren, volg je gewoon de stappen op de officiële Docker website voor jouw besturingssysteem (Windows, macOS, Linux). Als je vastloopt, zijn er veel tutorials en forums online waar je hulp kunt krijgen.
 
@@ -20,23 +20,23 @@ Om Docker te installeren, volg je gewoon de stappen op de officiële Docker webs
 
 Zie link [Docker install](https://docs.docker.com/engine/install/)
 
-**Basiscommando's**
+### **Basiscommando's**
 
 * `docker run`: Start een container.
 * `docker build`: Maakt een image aan van je Dockerfile.
 * `docker ps:` Laat zien welke containers op dit moment draaien.
 * `docker images`: Laat zien welke images je hebt.
 
-**Dockerfile**
+## **Dockerfile**
 
 Een Dockerfile vertelt Docker hoe je app moet worden gebouwd. Een simpel voorbeeld is een webserver starten. Hierin staat bijvoorbeeld welke basisimage je wilt gebruiken en welke commando's er moeten worden uitgevoerd.
 
-**Docker Compose**
+## **Docker Compose**
 
 Docker Compose helpt je om met één commando meerdere containers te starten en te beheren. Je beschrijft in een docker-compose.yml bestand hoe je omgeving eruitziet, bijvoorbeeld een webserver samen met een database.
 
 
-**VOORBEELD COMPOSER:**
+## **VOORBEELD COMPOSER:**
 ```yaml
  version: '3'
  services:
@@ -54,7 +54,7 @@ Docker Compose helpt je om met één commando meerdere containers te starten en 
 ```
 
 
-**Andere voorbeeld commando's**
+### **Andere voorbeeld commando's**
 
 Start een container van de mijnwebapp image:
 `docker run mijnwebapp`
@@ -72,9 +72,9 @@ Laat alle Docker images zien die op je machine staan.
 
 
 
-**DE INSTALLATIE OP DE DRIE SOFTWARE SYSTEMEN**
+## **DE INSTALLATIE OP DE DRIE SOFTWARE SYSTEMEN**
 
-**Installatie op Windows**
+## **Installatie op Windows**
 Bezoek de Docker Website:
 Ga naar de [Docker install](https://docs.docker.com/engine/install/) pagina.
 
@@ -88,7 +88,7 @@ Volg de installatie-instructies. Tijdens de installatie kan je gevraagd worden o
 Start Docker Desktop:
 Na de installatie, start Docker Desktop en wacht tot het Docker symbool in je systeemvak aangeeft dat Docker draait.
 
-**Installatie op macOS**
+### **Installatie op macOS**
 Bezoek de Docker Website:
 Ga naar de [Docker install](https://docs.docker.com/engine/install/) pagina.
 
@@ -104,7 +104,7 @@ Ga naar je Applications map en start Docker. Wacht tot het Docker symbool in je 
 
 
 
-**Installatie Linux**
+### **Installatie Linux**
 
 Dit is wat complexer, dit is afhankelijk de linux distributie
 
