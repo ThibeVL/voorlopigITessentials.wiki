@@ -53,6 +53,9 @@ Docker Compose helpt je om met één commando meerdere containers te starten en 
 
 ```
 
+Port: Kies zelf de port voor jouw website dit betekent localhost:5000 is nu van toepassing om hier naar toe te browsen.
+Het depends on db, dus is afhankelijk van de database die db noemt, als je eronder kijkt zie je de database. Je kan hier je wachtwoord makkelijk invullen.
+
 
 ### **Andere voorbeeld commando's**
 
